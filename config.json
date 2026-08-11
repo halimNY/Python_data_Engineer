@@ -1,0 +1,4 @@
+{
+"input_file": "data/raw/derty_data.csv",
+"output_file": "data/processed/cleaned_data.csv"
+}

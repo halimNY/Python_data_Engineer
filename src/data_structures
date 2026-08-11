@@ -1,0 +1,19 @@
+# list
+list1 = [1, 1, 2, 3, 3, 4, 5]
+print("List:", list)
+tuple = (1, 2, 3, 4, 5)
+print("Tuple:", tuple)
+
+print("Set:", set)
+dict = {"a": 1, "b": 2, "c": 3}
+print("Dictionary:", dict)
+
+list1.append(6)
+print("Updated List:", list)
+tuple = tuple + (6,)
+
+print("Updated Tuple:", tuple)
+
+print("Updated Set:", set)
+set2 = set(list1)
+print("Set converted to List:", set2)

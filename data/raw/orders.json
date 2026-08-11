@@ -1,0 +1,20 @@
+[
+    {
+        "Order ID": 1,
+        "Customer Name": "Alice",
+        "amount": 250,
+        "country": "USA"
+    },
+    {
+        "Order ID": 2,
+        "Customer Name": "Bob",
+        "amount": 150,
+        "country": "Canada"
+    },
+    {
+        "Order ID": 3,
+        "Customer Name": "Charlie",
+        "amount": 300,
+        "country": "UK"
+    }
+]

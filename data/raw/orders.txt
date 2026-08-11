@@ -1,0 +1,4 @@
+Order ID, Customer Name, amount, country
+1, Alice, 250, USA
+2, Bob, 150, Canada
+3, Charlie, 300, UK
